@@ -1,0 +1,104 @@
+{
+  "common": {
+    "search": "Zoeken",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "generate": "Genereren",
+    "import": "Importeren",
+    "export": "Exporteren",
+    "active": "Actief",
+    "inactive": "Inactief",
+    "backToHome": "Terug naar home",
+    "dateFrom": "Van datum",
+    "dateTo": "Tot datum"
+  },
+  "login": {
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "submit": "Inloggen",
+    "forgotPassword": "Wachtwoord vergeten?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "cashflow": "Cashflow",
+    "recentActivity": "Recente activiteit",
+    "unpaidInvoices": "Openstaande facturen",
+    "qualityMonitor": "Kwaliteitsmonitor"
+  },
+  "invoices": {
+    "title": "Facturen",
+    "invoice": "Factuur",
+    "create": "Nieuwe factuur",
+    "import": "Importeren",
+    "importCsv": "Facturen importeren via CSV",
+    "importCsvDescription": "Upload een CSV-bestand met factuurgegevens. Download eerst de template voor het juiste formaat.",
+    "selectCsvFile": "Selecteer CSV-bestand",
+    "send": "Versturen",
+    "markPaid": "Markeer als betaald",
+    "contact": "Relatie",
+    "issueDate": "Factuurdatum",
+    "dueDate": "Vervaldatum",
+    "lines": "Regels",
+    "details": "Details",
+    "attachments": "Bijlagen",
+    "ledgerAccount": "Grootboekrekening",
+    "status": {
+      "draft": "Concept",
+      "open": "Open",
+      "paid": "Betaald",
+      "overdue": "Verlopen",
+      "cancelled": "Geannuleerd"
+    },
+    "recurring": {
+      "title": "Terugkerende facturen",
+      "create": "Nieuwe terugkerende factuur",
+      "frequency": {
+        "weekly": "Wekelijks",
+        "monthly": "Maandelijks",
+        "quarterly": "Per kwartaal",
+        "yearly": "Jaarlijks"
+      }
+    }
+  },
+  "contacts": {
+    "title": "Relaties",
+    "add": "Nieuwe relatie",
+    "all": "Alle",
+    "customers": "Klanten",
+    "suppliers": "Leveranciers",
+    "type": {
+      "customer": "Klant",
+      "supplier": "Leverancier",
+      "both": "Klant & Leverancier"
+    }
+  },
+  "banking": {
+    "statements": "Bankafschriften",
+    "import": "Importeren",
+    "selectAccount": "Selecteer bankrekening"
+  },
+  "ledger": {
+    "title": "Grootboek",
+    "account": "Grootboekrekening",
+    "newEntry": "Nieuwe boeking",
+    "lines": "regels"
+  },
+  "reports": {
+    "vat": { "title": "BTW-aangifte" },
+    "balance": { "title": "Balans" },
+    "profitLoss": { "title": "Winst & Verlies" }
+  },
+  "settings": {
+    "title": "Instellingen",
+    "general": "Algemeen",
+    "users": "Gebruikers",
+    "integrations": "Koppelingen",
+    "billing": "Facturatie"
+  },
+  "errors": {
+    "pageNotFound": "De pagina die u zoekt bestaat niet."
+  }
+}

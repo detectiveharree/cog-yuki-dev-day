@@ -1,0 +1,84 @@
+{
+  "common": {
+    "search": "Rechercher",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "generate": "Générer",
+    "import": "Importer",
+    "export": "Exporter",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "backToHome": "Retour à l'accueil",
+    "dateFrom": "Date début",
+    "dateTo": "Date fin"
+  },
+  "login": {
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "forgotPassword": "Mot de passe oublié ?"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "cashflow": "Trésorerie",
+    "recentActivity": "Activité récente",
+    "unpaidInvoices": "Factures impayées",
+    "qualityMonitor": "Moniteur de qualité"
+  },
+  "invoices": {
+    "title": "Factures",
+    "invoice": "Facture",
+    "create": "Nouvelle facture",
+    "import": "Importer",
+    "send": "Envoyer",
+    "markPaid": "Marquer comme payé",
+    "contact": "Contact",
+    "issueDate": "Date d'émission",
+    "dueDate": "Date d'échéance",
+    "lines": "Lignes",
+    "details": "Détails",
+    "attachments": "Pièces jointes",
+    "status": {
+      "draft": "Brouillon",
+      "open": "Ouverte",
+      "paid": "Payée",
+      "overdue": "En retard",
+      "cancelled": "Annulée"
+    },
+    "recurring": {
+      "title": "Factures récurrentes",
+      "create": "Nouvelle facture récurrente",
+      "frequency": {
+        "weekly": "Hebdomadaire",
+        "monthly": "Mensuel",
+        "quarterly": "Trimestriel",
+        "yearly": "Annuel"
+      }
+    }
+  },
+  "contacts": {
+    "title": "Contacts",
+    "add": "Nouveau contact",
+    "all": "Tous",
+    "customers": "Clients",
+    "suppliers": "Fournisseurs",
+    "type": {
+      "customer": "Client",
+      "supplier": "Fournisseur",
+      "both": "Client & Fournisseur"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "general": "Général",
+    "users": "Utilisateurs",
+    "integrations": "Intégrations",
+    "billing": "Facturation"
+  },
+  "errors": {
+    "pageNotFound": "La page que vous recherchez n'existe pas."
+  }
+}

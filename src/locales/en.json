@@ -1,0 +1,85 @@
+{
+  "common": {
+    "search": "Search",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "generate": "Generate",
+    "import": "Import",
+    "export": "Export",
+    "active": "Active",
+    "inactive": "Inactive",
+    "backToHome": "Back to home",
+    "dateFrom": "Date from",
+    "dateTo": "Date to"
+  },
+  "login": {
+    "email": "Email address",
+    "password": "Password",
+    "submit": "Sign in",
+    "forgotPassword": "Forgot password?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "cashflow": "Cash Flow",
+    "recentActivity": "Recent Activity",
+    "unpaidInvoices": "Outstanding Invoices",
+    "qualityMonitor": "Quality Monitor"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "invoice": "Invoice",
+    "create": "New Invoice",
+    "import": "Import",
+    "send": "Send",
+    "markPaid": "Mark as paid",
+    "contact": "Contact",
+    "issueDate": "Issue date",
+    "dueDate": "Due date",
+    "lines": "Lines",
+    "details": "Details",
+    "attachments": "Attachments",
+    "ledgerAccount": "Ledger account",
+    "status": {
+      "draft": "Draft",
+      "open": "Open",
+      "paid": "Paid",
+      "overdue": "Overdue",
+      "cancelled": "Cancelled"
+    },
+    "recurring": {
+      "title": "Recurring Invoices",
+      "create": "New Recurring Invoice",
+      "frequency": {
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+        "quarterly": "Quarterly",
+        "yearly": "Yearly"
+      }
+    }
+  },
+  "contacts": {
+    "title": "Contacts",
+    "add": "New Contact",
+    "all": "All",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "type": {
+      "customer": "Customer",
+      "supplier": "Supplier",
+      "both": "Customer & Supplier"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "users": "Users",
+    "integrations": "Integrations",
+    "billing": "Billing"
+  },
+  "errors": {
+    "pageNotFound": "The page you are looking for does not exist."
+  }
+}

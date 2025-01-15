@@ -1,0 +1,48 @@
+@import '~vuetify/src/styles/styles.sass';
+@import './variables';
+
+html, body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  background-color: $yuki-bg;
+}
+
+.v-application {
+  font-family: $font-family-base !important;
+}
+
+// Utility classes
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// Transition animations
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.2s ease;
+}
+
+.fade-enter,
+.fade-leave-to {
+  opacity: 0;
+}
+
+// Custom scrollbar
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
