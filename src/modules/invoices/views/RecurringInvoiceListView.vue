@@ -57,6 +57,7 @@ export default defineComponent({
       { text: 'Volgende datum', value: 'nextDate' },
       { text: 'Bedrag', value: 'totalAmount', align: 'end' },
       { text: 'Status', value: 'active' },
+      { text: 'Laatst gegenereerd', value: 'lastGenerated' },
       { text: '', value: 'actions', sortable: false, align: 'end' },
     ]
 
