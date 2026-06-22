@@ -41,8 +41,9 @@ export const invoiceService = {
   async downloadCsvTemplate(): Promise<Blob> {
     const { data } = await api.get('/invoices/csv-template', {
       responseType: 'blob',
+      headers: { 'Accept': 'text/csv' },
     })
-    return data
+    return new Blob([data], { type: 'text/csv;charset=utf-8' })
   },
 
   async importFromCsv(file: File): Promise<{ imported: number; errors: string[] }> {
