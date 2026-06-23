@@ -1,7 +1,7 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
 import type { RouteConfig } from 'vue-router'
-import { useAuthStore } from '@/stores/auth'
+// Auth guard uses localStorage directly to avoid Pinia timing issues
 
 Vue.use(VueRouter)
 
@@ -106,10 +106,12 @@ const router = new VueRouter({
 })
 
 router.beforeEach((to, _from, next) => {
-  const auth = useAuthStore()
-  if (to.meta?.requiresAuth && !auth.isAuthenticated) {
-    next({ name: 'login', query: { redirect: to.fullPath } })
-    return
+  if (to.meta?.requiresAuth) {
+    const token = localStorage.getItem('yuki_token')
+    if (!token) {
+      next({ name: 'login', query: { redirect: to.fullPath } })
+      return
+    }
   }
   next()
 })

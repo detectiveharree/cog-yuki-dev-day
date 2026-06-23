@@ -2,7 +2,13 @@
   <v-app>
     <TheNavbar v-if="!isFullscreenRoute" />
     <v-main>
-      <router-view />
+      <!-- TODO: Transition animations — the <transition> wrapper is here but
+           the CSS classes are empty so there's no visible fade on navigation.
+           Fix: Add .page-enter-active, .page-leave-active transition styles
+           and .page-enter, .page-leave-to opacity/transform rules -->
+      <transition name="page" mode="out-in">
+        <router-view :key="$route.path" />
+      </transition>
     </v-main>
     <TheFooter v-if="!isFullscreenRoute" />
     <GlobalSnackbar />

@@ -12,31 +12,24 @@
 
 <script lang="ts">
 import { defineComponent, ref, onMounted, onBeforeUnmount } from 'vue'
-import mapboxgl from 'mapbox-gl'
+// TODO: mapbox-gl import disabled until VITE_MAPBOX_TOKEN is configured
+// import mapboxgl from 'mapbox-gl'
 
 export default defineComponent({
   name: 'PartnerMap',
   setup() {
     const mapContainer = ref<HTMLElement | null>(null)
-    let map: mapboxgl.Map | null = null
+    let map: any = null
 
     onMounted(() => {
-      const token = import.meta.env.VITE_MAPBOX_TOKEN
-      if (!token || !mapContainer.value) return
-
-      mapboxgl.accessToken = token
-      map = new mapboxgl.Map({
-        container: mapContainer.value,
-        style: 'mapbox://styles/yukisoftware/cmm1rubj8005701qp1e7fe2sa',
-        center: [5.2913, 52.1326],
-        zoom: 7,
-      })
-
-      map.addControl(new mapboxgl.NavigationControl(), 'top-right')
+      // Map initialization disabled — requires VITE_MAPBOX_TOKEN
+      if (mapContainer.value) {
+        mapContainer.value.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;background:#e8e0f0;border-radius:12px;"><p style="color:#6B2FAD;font-size:1.1rem;">Kaart laden... (Mapbox token vereist)</p></div>'
+      }
     })
 
     onBeforeUnmount(() => {
-      map?.remove()
+      // cleanup
     })
 
     return { mapContainer }

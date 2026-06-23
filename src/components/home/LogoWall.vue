@@ -1,8 +1,8 @@
 <template>
-  <section class="logo-wall py-12">
+  <section class="logo-wall py-12" v-scroll-reveal>
     <v-container>
       <p class="text-center text-body-1 grey--text text--darken-1 mb-8">
-        Meer dan 136.524 bedrijven geloven al in de kracht van Yuki's online boekhoudprogramma.
+        Meer dan <AnimatedCounter :target="136524" /> bedrijven geloven al in de kracht van Yuki's online boekhoudprogramma.
         <br />Ben jij de volgende?
       </p>
       <div class="logo-wall__grid">
@@ -14,9 +14,11 @@
 
 <script lang="ts">
 import { defineComponent } from 'vue'
+import AnimatedCounter from '@/components/common/AnimatedCounter.vue'
 
 export default defineComponent({
   name: 'LogoWall',
+  components: { AnimatedCounter },
   setup() {
     const logos = [
       { src: '/images/Logowall_NL_bentacera.png', alt: 'Bentacera' },

@@ -1,5 +1,5 @@
 <template>
-  <section class="pricing-cta py-16">
+  <section class="pricing-cta py-16" v-scroll-reveal>
     <v-container>
       <v-card flat class="pricing-cta__card pa-12 text-center">
         <h2 class="text-h4 white--text font-weight-bold mb-4">Klaar om te starten?</h2>

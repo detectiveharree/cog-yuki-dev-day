@@ -1,9 +1,9 @@
 <template>
-  <section class="testimonials py-16">
+  <section class="testimonials py-16" v-scroll-reveal>
     <v-container>
       <h2 class="text-h4 text-center font-weight-bold mb-12">Wat onze klanten zeggen</h2>
-      <swiper :options="swiperOptions" class="testimonials__slider">
-        <swiper-slide v-for="testimonial in testimonials" :key="testimonial.name">
+      <v-row>
+        <v-col v-for="testimonial in testimonials" :key="testimonial.name" cols="12" md="4">
           <v-card flat class="pa-8 testimonials__card">
             <p class="text-body-1 font-italic mb-4">"{{ testimonial.quote }}"</p>
             <div class="d-flex align-center">
@@ -16,8 +16,8 @@
               </div>
             </div>
           </v-card>
-        </swiper-slide>
-      </swiper>
+        </v-col>
+      </v-row>
     </v-container>
   </section>
 </template>
@@ -28,13 +28,6 @@ import { defineComponent } from 'vue'
 export default defineComponent({
   name: 'TestimonialsSection',
   setup() {
-    const swiperOptions = {
-      slidesPerView: 1,
-      spaceBetween: 24,
-      autoplay: { delay: 5000 },
-      breakpoints: { 960: { slidesPerView: 2 } },
-    }
-
     const testimonials = [
       {
         quote: 'Yuki heeft onze verwerkingstijd met 60% teruggebracht. De automatische herkenning werkt fantastisch.',
@@ -56,7 +49,7 @@ export default defineComponent({
       },
     ]
 
-    return { swiperOptions, testimonials }
+    return { testimonials }
   },
 })
 </script>
